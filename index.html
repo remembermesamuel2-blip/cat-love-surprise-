@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cat Love Surprise ❤️</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+background:linear-gradient(#ffb6d9,#ff5c8a);
+color:white;
+text-align:center;
+}
+
+.box{
+background:rgba(255,255,255,.2);
+padding:25px;
+border-radius:25px;
+backdrop-filter:blur(10px);
+width:90%;
+max-width:400px;
+}
+
+.cats{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:20px;
+}
+
+.cat{
+width:130px;
+height:130px;
+object-fit:cover;
+border-radius:50%;
+animation:move 3s forwards;
+border:5px solid white;
+}
+
+.left{
+transform:translateX(-200px);
+}
+
+.right{
+transform:translateX(200px);
+}
+
+@keyframes move{
+to{
+transform:translateX(0);
+}
+}
+
+button{
+padding:15px 30px;
+border:none;
+border-radius:30px;
+font-size:18px;
+margin:10px;
+cursor:pointer;
+}
+
+.yes{
+background:white;
+color:#ff4d6d;
+}
+
+.no{
+background:#333;
+color:white;
+}
+
+#result{
+font-size:22px;
+margin-top:20px;
+}
+
+.heart{
+position:absolute;
+bottom:-20px;
+animation:up 5s linear;
+}
+
+@keyframes up{
+to{
+transform:translateY(-110vh);
+opacity:0;
+}
+}
+
+.hug{
+animation:hug .8s infinite;
+}
+
+@keyframes hug{
+50%{
+scale:1.1;
+}
+}
+
+.sad{
+filter:grayscale(1);
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="box">
+
+<div class="cats" id="cats">
+
+<img class="
